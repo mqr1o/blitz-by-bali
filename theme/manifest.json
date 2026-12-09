@@ -1,0 +1,154 @@
+{
+  "manifest_version": 3,
+  "name": "Blitz by BALI",
+  "version": "1.0.0",
+  "description": "Black-and-gold browser theme from Blitz Enterprises: gold matrix rain, a storm cloud and the BALI ridgeline.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "theme": {
+    "images": {
+      "theme_frame": "images/frame.png",
+      "theme_frame_inactive": "images/frame_inactive.png",
+      "theme_frame_incognito": "images/frame.png",
+      "theme_frame_incognito_inactive": "images/frame_inactive.png",
+      "theme_ntp_background": "images/ntp_background.png"
+    },
+    "colors": {
+      "frame": [
+        5,
+        5,
+        5
+      ],
+      "frame_inactive": [
+        10,
+        9,
+        7
+      ],
+      "frame_incognito": [
+        5,
+        5,
+        5
+      ],
+      "frame_incognito_inactive": [
+        10,
+        9,
+        7
+      ],
+      "toolbar": [
+        18,
+        17,
+        16
+      ],
+      "toolbar_button_icon": [
+        212,
+        175,
+        55
+      ],
+      "toolbar_text": [
+        247,
+        242,
+        230
+      ],
+      "tab_text": [
+        240,
+        207,
+        106
+      ],
+      "tab_background_text": [
+        179,
+        170,
+        150
+      ],
+      "tab_background_text_inactive": [
+        120,
+        112,
+        98
+      ],
+      "background_tab": [
+        12,
+        11,
+        9
+      ],
+      "background_tab_inactive": [
+        9,
+        8,
+        7
+      ],
+      "bookmark_text": [
+        212,
+        175,
+        55
+      ],
+      "omnibox_background": [
+        5,
+        5,
+        5
+      ],
+      "omnibox_text": [
+        247,
+        242,
+        230
+      ],
+      "ntp_background": [
+        5,
+        5,
+        5
+      ],
+      "ntp_text": [
+        247,
+        242,
+        230
+      ],
+      "ntp_link": [
+        240,
+        207,
+        106
+      ],
+      "ntp_header": [
+        212,
+        175,
+        55
+      ],
+      "button_background": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "tints": {
+      "buttons": [
+        0.13,
+        0.65,
+        0.65
+      ],
+      "frame": [
+        -1,
+        -1,
+        0.5
+      ],
+      "frame_inactive": [
+        -1,
+        -1,
+        0.5
+      ],
+      "frame_incognito": [
+        -1,
+        -1,
+        0.5
+      ],
+      "frame_incognito_inactive": [
+        -1,
+        -1,
+        0.5
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat"
+    }
+  }
+}

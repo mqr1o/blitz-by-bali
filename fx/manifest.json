@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Blitz by BALI FX",
+  "version": "1.0.0",
+  "description": "Animated black-and-gold new tab, forced dark mode for any site, and a Blitz google.com homepage. Companion to the Blitz by BALI theme.",
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "action": { "default_title": "Blitz FX", "default_popup": "popup.html", "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png" } },
+  "options_page": "popup.html",
+  "background": { "service_worker": "bg.js" },
+  "chrome_url_overrides": { "newtab": "newtab.html" },
+  "permissions": ["storage", "scripting", "search", "activeTab"],
+  "host_permissions": ["https://www.google.com/*"],
+  "optional_host_permissions": ["<all_urls>"],
+  "content_scripts": [{
+    "matches": ["https://www.google.com/*"],
+    "js": ["fx.js", "google.js"],
+    "css": ["google.css"],
+    "run_at": "document_start"
+  }]
+}

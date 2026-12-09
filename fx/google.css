@@ -1,0 +1,16 @@
+/* Blitz skin for the google.com homepage. Only active while html has the blitz-g class. */
+html.blitz-g, html.blitz-g body { background: #050505 !important; color-scheme: dark; }
+html.blitz-g body :is(div, span, label, p, li, textarea, input, button, h1, h2, h3) { color: #f7f2e6; }
+html.blitz-g body a, html.blitz-g body a * { color: #f0cf6a !important; }
+html.blitz-g textarea[name="q"], html.blitz-g input[name="q"] { color: #f7f2e6 !important; caret-color: #f0cf6a; }
+html.blitz-g .blitz-box { background: rgba(18, 17, 16, 0.86) !important; border: 1px solid rgba(212, 175, 55, 0.6) !important;
+  box-shadow: 0 0 26px rgba(212, 175, 55, 0.22) !important; backdrop-filter: blur(6px); }
+html.blitz-g .blitz-box:hover, html.blitz-g .blitz-box:focus-within { border-color: #f0cf6a !important; box-shadow: 0 0 34px rgba(212, 175, 55, 0.4) !important; }
+html.blitz-g .blitz-chip { background: rgba(18, 17, 16, 0.8) !important; border: 1px solid rgba(212, 175, 55, 0.35) !important; }
+html.blitz-g .blitz-chip:hover { border-color: #f0cf6a !important; }
+html.blitz-g .blitz-gold { background: #d4af37 !important; color: #050505 !important; }
+html.blitz-g .blitz-gold * { color: #050505 !important; }
+html.blitz-g .blitz-logo { filter: grayscale(1) brightness(1.5) sepia(1) saturate(2.6) hue-rotate(-8deg) drop-shadow(0 0 16px rgba(212, 175, 55, 0.55)); }
+html.blitz-g body > :not(canvas) { position: relative; z-index: 1; }
+html.blitz-g #blitz-g-mark { position: fixed; left: 0; right: 0; bottom: 64px; z-index: 1; text-align: center; pointer-events: none;
+  font: 600 11px/1 "Avenir Next", system-ui, sans-serif; letter-spacing: .38em; color: rgba(240, 207, 106, .75); }

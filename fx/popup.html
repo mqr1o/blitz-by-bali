@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blitz FX</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header><span class="bali">BALI</span><span class="blitz">BLITZ ENTERPRISES</span></header>
+
+<section>
+  <h2>Animations</h2>
+  <label class="row main"><span>Animations</span><input type="checkbox" data-key="anim"></label>
+  <div class="seg" role="radiogroup" aria-label="Strength">
+    <button data-level="1">LOW</button><button data-level="2">STORM</button>
+  </div>
+  <div class="sub">
+    <label class="row"><span>Matrix numbers</span><input type="checkbox" data-key="numbers"></label>
+    <label class="row"><span>Clouds</span><input type="checkbox" data-key="clouds"></label>
+    <label class="row"><span>Lightning</span><input type="checkbox" data-key="bolts"></label>
+    <label class="row"><span>Ridgeline wave</span><input type="checkbox" data-key="wave"></label>
+    <label class="row"><span>Battery saver <em>30 fps, lighter drawing</em></span><input type="checkbox" data-key="saver"></label>
+  </div>
+  <p class="note">Effects pause in background tabs and stay still if macOS Reduce Motion is on.</p>
+</section>
+
+<section>
+  <h2>Dark mode</h2>
+  <label class="row main"><span>Force dark mode on every site</span><input type="checkbox" id="dark"></label>
+  <label class="row" id="skiprow" hidden><span>Leave <b id="site"></b> as it is</span><input type="checkbox" id="skip"></label>
+  <p class="note">Turning this on asks Brave to let Blitz FX change pages on all sites. Sites that are already dark are left alone.</p>
+</section>
+
+<section>
+  <h2>Google</h2>
+  <label class="row main"><span>Blitz google.com homepage</span><input type="checkbox" data-key="google"></label>
+</section>
+
+<script src="fx.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
